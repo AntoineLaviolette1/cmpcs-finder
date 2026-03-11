@@ -1,0 +1,15 @@
+%dzn_filename;minimal_cost;min_status;flat_cost
+%S10_E5_8.dzn;3;OPTIMAL_SOLUTION;24
+%['stop_time',[6],-9];['stop_time',[10],-10];['start_time',[10],5]
+%minimal_changes
+%['stop_time',[9],-3]
+n_shifts = 10;
+n_employees = 5;
+n_expertises = 3;
+contract = [0, 96, 96, 96, 72];
+employee_expertises = [{1, 2, 3},{1, 2},{1, 2},{1},{1, 2}];
+start_time = [30, 30, 30, 30, 30, 30, 54, 74, 76, 81];
+stop_time = [50, 50, 42, 50, 50, 41, 72, 92, 92, 82];
+req_expertise = [2, 2, 2, 2, 2, 2, 2, 2, 1, 1];
+time_units_per_hour = 4;
+MAX_DIFF = 244;

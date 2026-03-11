@@ -1,0 +1,4 @@
+soft_start_time = [true,true,true,true,true,true,true,true,true,true];
+soft_stop_time = [true,true,true,true,true,true,true,true,true,true];
+soft_contract = [true,true,true,true,true,true,true,true,true,true];
+soft_req_expertise = [true,true,true,true,true,true,true,true,true,true];

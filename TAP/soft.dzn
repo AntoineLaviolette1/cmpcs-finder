@@ -1,0 +1,2 @@
+soft_capacities = [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true];
+soft_volumeToShip = [true, true, true, true, true,true,true,true,true,true,true,true,true,true,true];
